@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Noticego · Informação com apuração, clareza e velocidade</title>
+<meta name="description" content="Noticego: jornalismo digital com apuração responsável, clareza e velocidade. Cobertura, conteúdo patrocinado, newsletter e comunicação para marcas. Prévia de site.">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1b2a'/%3E%3Cpath d='M18 46V18h6l16 20V18h6v28h-6L24 26v20z' fill='%23c9a96a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d1b2a;--ink2:#14283d;--paper:#f7f4ee;--paper2:#efeae0;--line:#ddd6c7;--brass:#b8935a;--brass2:#d3b277;--txt:#1b2733;--mut:#5b6672;--wa:#1faa59}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.65;color:var(--txt);background:var(--paper);overflow-x:hidden}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.01em;line-height:1.12}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+section[id]{scroll-margin-top:76px}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15.5px;border:1.5px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s,background .2s,border-color .2s,color .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:#198f4a}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}.btn-ghost:hover{border-color:var(--brass2);color:var(--brass2)}
+.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:var(--ink2)}
+.btn svg{width:20px;height:20px;flex:none}
+.preview{background:var(--brass);color:#1a1205;text-align:center;font-size:12.5px;font-weight:600;letter-spacing:.06em;padding:7px 14px}
+header.top{position:sticky;top:0;z-index:50;background:rgba(13,27,42,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:11px;color:#fff;font-family:Fraunces,Georgia,serif;font-size:23px;font-weight:600;letter-spacing:.01em}
+.logo svg{width:34px;height:34px}.logo b{color:var(--brass2);font-weight:600}
+nav.main{display:flex;align-items:center;gap:30px}
+nav.main a{color:#c9d3de;font-size:14.5px;font-weight:500;transition:color .2s}
+nav.main a:hover{color:#fff}
+nav.main a.btn{min-height:42px;padding:0 20px;color:#fff;font-size:14.5px}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.25);border-radius:10px;width:44px;height:44px;color:#fff;cursor:pointer;align-items:center;justify-content:center}
+.burger svg{width:22px;height:22px}
+/* hero */
+.hero{background:radial-gradient(1200px 520px at 85% -10%,#1d3a57 0,transparent 60%),var(--ink);color:#fff;padding:84px 0 96px;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,66px);margin:18px 0 22px}
+.hero h1 em{font-style:italic;color:var(--brass2);font-weight:400}
+.hero p.lead{font-size:19px;color:#b9c6d4;max-width:540px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero .note{margin-top:22px;font-size:13.5px;color:#8da0b3}
+.front{background:var(--paper);color:var(--txt);border-radius:6px;padding:26px 26px 30px;box-shadow:0 30px 70px rgba(0,0,0,.45);transform:rotate(1.4deg);border-top:5px solid var(--brass)}
+.front .mast{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:16px}
+.front .mast strong{font-family:Fraunces,Georgia,serif;font-size:22px}
+.front .mast span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.front h3{font-size:25px;margin-bottom:10px}
+.front .ph{height:9px;border-radius:5px;background:var(--line);margin:9px 0}
+.front .ph.s{width:72%}.front .ph.xs{width:48%}
+.front .img{height:120px;border-radius:4px;margin:14px 0;background:linear-gradient(135deg,var(--ink2),#31506e)}
+.front .tag{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);font-weight:600}
+.front small{display:block;margin-top:16px;font-size:11.5px;color:var(--mut)}
+/* sections */
+section.s{padding:96px 0}
+.head{max-width:680px;margin-bottom:54px}
+.head h2{font-size:clamp(30px,4vw,44px);margin:12px 0 16px}
+.head p{color:var(--mut);font-size:18px}
+#sobre .cols{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+#sobre p+p{margin-top:18px}
+#sobre blockquote{font-family:Fraunces,Georgia,serif;font-size:27px;line-height:1.35;color:var(--ink);border-left:3px solid var(--brass);padding-left:26px}
+#servicos{background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:34px 32px;transition:box-shadow .25s,transform .25s}
+.card:hover{box-shadow:0 18px 44px rgba(13,27,42,.1);transform:translateY(-3px)}
+.card .n{font-family:Fraunces,Georgia,serif;font-size:15px;color:var(--brass);font-weight:600;letter-spacing:.1em}
+.card h3{font-size:25px;margin:10px 0 12px}
+.card p{color:var(--mut);font-size:16.5px}
+.card a.more{display:inline-block;margin-top:18px;font-weight:600;font-size:14.5px;color:var(--ink);border-bottom:1.5px solid var(--brass);padding-bottom:2px}
+#diferenciais{background:var(--ink);color:#fff}
+#diferenciais .head p{color:#a9b8c8}
+#diferenciais h2{color:#fff}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:34px}
+.feat div{border-top:1px solid rgba(255,255,255,.22);padding-top:24px}
+.feat .ic{width:42px;height:42px;color:var(--brass2);margin-bottom:16px}
+.feat h3{font-size:21px;margin-bottom:10px;color:#fff}
+.feat p{font-size:15.5px;color:#a9b8c8;line-height:1.6}
+#contato .box{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:52px;box-shadow:0 24px 60px rgba(13,27,42,.07)}
+#contato h2{font-size:clamp(28px,3.6vw,40px);margin:12px 0 16px}
+#contato .info{color:var(--mut)}
+#contato ul{list-style:none;margin-top:26px;display:grid;gap:14px}
+#contato li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+#contato li svg{width:20px;height:20px;color:var(--brass);flex:none;margin-top:3px}
+form{display:grid;gap:16px}
+label{display:grid;gap:7px;font-size:13.5px;font-weight:600;color:var(--ink);letter-spacing:.02em}
+input,select,textarea{font:inherit;font-size:16px;font-weight:400;color:var(--txt);background:var(--paper);border:1.5px solid var(--line);border-radius:9px;padding:13px 15px;width:100%;transition:border-color .2s,box-shadow .2s}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--brass);box-shadow:0 0 0 3px rgba(184,147,90,.2);background:#fff}
+form .hint{font-size:12.5px;color:var(--mut);font-weight:400}
+footer{background:#08121d;color:#8da0b3;padding:44px 0 52px;font-size:14px}
+footer .row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+footer .logo{font-size:20px}
+footer p{max-width:520px;line-height:1.6}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}footer nav a:hover{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:none;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.35);color:#fff}
+.fab svg{width:30px;height:30px}
+@media(max-width:960px){
+ .hero .grid,#sobre .cols,#contato .box{grid-template-columns:1fr;gap:40px}
+ .feat{grid-template-columns:repeat(2,1fr)}
+ .front{transform:none;max-width:460px}
+ #contato .box{padding:34px 24px}
+}
+@media(max-width:760px){
+ body{font-size:16.5px}
+ .burger{display:inline-flex}
+ nav.main{position:absolute;top:68px;left:0;right:0;background:var(--ink);flex-direction:column;align-items:stretch;gap:0;padding:8px 22px 22px;border-bottom:1px solid rgba(255,255,255,.1);display:none}
+ nav.main.open{display:flex}
+ nav.main a{padding:15px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:16px}
+ nav.main a.btn{margin-top:16px;border:0;justify-content:center}
+ .hero{padding:56px 0 64px}
+ section.s{padding:68px 0}
+ .cards{grid-template-columns:1fr}
+ .card{padding:28px 24px}
+ .feat{grid-template-columns:1fr;gap:28px}
+ .hero .cta .btn{width:100%}
+ .fab{display:flex}
+ #sobre blockquote{font-size:23px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body id="topo">
+<div class="preview">Prévia de site para apresentação · criada por Ricardo Rückert · não é o site oficial da Noticego</div>
+
+<header class="top">
+ <div class="wrap">
+  <a href="#topo" class="logo" aria-label="Noticego, início">
+   <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#14283d" stroke="#b8935a" stroke-width="2"/><path d="M18 46V18h6l16 20V18h6v28h-6L24 26v20z" fill="#d3b277"/></svg>
+   <span>Noti<b>cego</b></span>
+  </a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <nav class="main" id="menu" aria-label="Principal">
+   <a href="#sobre">Sobre</a>
+   <a href="#servicos">Serviços</a>
+   <a href="#diferenciais">Diferenciais</a>
+   <a href="#contato">Contato</a>
+   <a href="#" class="btn btn-wa wa-link" data-msg="Olá! Vim pelo site da Noticego e gostaria de falar com a equipe.">Falar no WhatsApp</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+ <div class="wrap grid">
+  <div>
+   <span class="eyebrow">Jornalismo digital · Comunicação</span>
+   <h1 id="h1">A notícia certa, <em>no momento certo</em>, do jeito que você entende.</h1>
+   <p class="lead">A Noticego leva informação com apuração responsável, linguagem clara e velocidade para quem decide, trabalha e vive na região. E dá às marcas um espaço de credibilidade para falar com esse público.</p>
+   <div class="cta">
+    <a href="#" class="btn btn-wa wa-link" data-msg="Olá! Vim pelo site da Noticego e gostaria de conversar sobre os serviços.">
+     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.900-5.3 11.900-11.9 0-3.200-1.200-6.200-3.400-8.3zM12 21.7a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.700-.3-.4a9.9 9.9 0 0 1-1.500-5.2C2.1 6.4 6.5 2 12 2c2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.400-4.4 9.800-9.9 9.8zm5.400-7.4c-.3-.1-1.800-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.2c-.2.200-.4.200-.7.1a8 8 0 0 1-4-3.5c-.3-.5.300-.5.900-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.600-.1 1.800-.7 2-1.4.3-.7.300-1.3.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg>
+     Falar no WhatsApp</a>
+    <a href="#servicos" class="btn btn-ghost">Conhecer os serviços</a>
+   </div>
+   <p class="note">Atendimento direto com a equipe, sem burocracia.</p>
+  </div>
+  <aside class="front" aria-label="Ilustração: modelo de página de notícias">
+   <div class="mast"><strong>Noticego</strong><span>Edição de exemplo</span></div>
+   <span class="tag">Região</span>
+   <h3>Título de exemplo: a manchete aparece aqui</h3>
+   <div class="ph"></div><div class="ph s"></div>
+   <div class="img" role="img" aria-label="Espaço reservado para foto"></div>
+   <span class="tag">Economia</span>
+   <div class="ph"></div><div class="ph xs"></div>
+   <small>Ilustração da diagramação. Textos e imagens reais serão da equipe da Noticego.</small>
+  </aside>
+ </div>
+</section>
+
+<section class="s" id="sobre" aria-labelledby="t-sobre">
+ <div class="wrap">
+  <div class="head"><span class="eyebrow">Sobre a Noticego</span><h2 id="t-sobre">Informação útil não precisa ser complicada.</h2></div>
+  <div class="cols">
+   <div>
+    <p>A Noticego nasce de uma ideia simples: o leitor merece saber o que está acontecendo ao redor dele, de forma rápida, verificada e sem rodeios.</p>
+    <p>Reunimos a agilidade do meio digital com o cuidado de quem apura antes de publicar. O resultado é um conteúdo que o leitor entende na primeira leitura e em que as empresas confiam para apresentar o que fazem de melhor.</p>
+    <p>Para quem anuncia, isso significa estar ao lado de informação séria, e ser lembrado por isso.</p>
+   </div>
+   <blockquote>Credibilidade se constrói notícia a notícia. É nela que um bom negócio quer estar por perto.</blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="servicos" aria-labelledby="t-serv">
+ <div class="wrap">
+  <div class="head"><span class="eyebrow">Serviços</span><h2 id="t-serv">Quatro formas de levar sua mensagem a quem importa.</h2><p>Do noticiário diário ao conteúdo sob medida para a sua marca.</p></div>
+  <div class="cards">
+   <article class="card"><span class="n">01</span><h3>Cobertura e notícias</h3><p>Reportagens, notas e atualizações com apuração, texto claro e publicação ágil, para o leitor acompanhar o que acontece sem perder tempo.</p><a href="#contato" class="more">Saber mais</a></article>
+   <article class="card"><span class="n">02</span><h3>Publicidade e patrocínio</h3><p>Espaços de divulgação ao lado de conteúdo confiável, com formatos pensados para a sua marca ser vista e lembrada.</p><a href="#contato" class="more">Pedir proposta</a></article>
+   <article class="card"><span class="n">03</span><h3>Conteúdo de marca</h3><p>Matérias, entrevistas e histórias da sua empresa, escritas por quem entende de comunicação e mantêm o tom jornalístico.</p><a href="#contato" class="more">Conversar sobre o projeto</a></article>
+   <article class="card"><span class="n">04</span><h3>Newsletter e canais diretos</h3><p>O resumo do que importa entregue direto ao leitor, em e-mail ou aplicativo de mensagens, com regularidade e sem excesso.</p><a href="#contato" class="more">Quero receber</a></article>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="diferenciais" aria-labelledby="t-dif">
+ <div class="wrap">
+  <div class="head"><span class="eyebrow">Diferenciais</span><h2 id="t-dif">O que nos separa do ruído.</h2><p>Compromissos que orientam cada texto publicado e cada parceria fechada.</p></div>
+  <div class="feat">
+   <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.2 8.200-8 9-4.800-.8-8-4.500-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.500-5"/></svg><h3>Apuração responsável</h3><p>Checamos antes de publicar. Informação confiável é o nosso ponto de partida.</p></div>
+   <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><h3>Agilidade</h3><p>Rapidez de quem está no meio digital, sem abrir mão do cuidado com o texto.</p></div>
+   <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><h3>Linguagem clara</h3><p>Textos diretos, que qualquer leitor entende, no celular ou no computador.</p></div>
+   <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.800-7-11a7 7 0 0 1 14 0c0 5.200-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><h3>Proximidade</h3><p>Conhecemos a realidade de quem lê e de quem empreende, e falamos a língua dela.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="contato" aria-labelledby="t-cont">
+ <div class="wrap">
+  <div class="box">
+   <div class="info">
+    <span class="eyebrow">Contato</span>
+    <h2 id="t-cont">Vamos conversar?</h2>
+    <p>Conte o que você precisa. A resposta vem direto pelo WhatsApp, de forma pessoal e sem compromisso.</p>
+    <ul>
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.600-5.2A8.5 8.5 0 1 1 21 12z"/></svg><span><strong>WhatsApp</strong><br>Use o formulário ou o botão verde.</span></li>
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.800-7-11a7 7 0 0 1 14 0c0 5.200-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><strong>Atuação</strong><br>Santa Catarina</span></li>
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span><strong>Retorno</strong><br>Respondemos assim que possível.</span></li>
+    </ul>
+   </div>
+   <form id="form" novalidate>
+    <label>Seu nome<input type="text" id="f-nome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?" required></label>
+    <label>Assunto
+     <select id="f-assunto" name="assunto">
+      <option>Cobertura e notícias</option>
+      <option>Publicidade e patrocínio</option>
+      <option>Conteúdo de marca</option>
+      <option>Newsletter e canais diretos</option>
+      <option>Outro assunto</option>
+     </select>
+    </label>
+    <label>Mensagem<textarea id="f-msg" name="msg" placeholder="Conte em poucas linhas o que você precisa."></textarea></label>
+    <button type="submit" class="btn btn-wa">Enviar pelo WhatsApp</button>
+    <span class="hint" id="hint">Ao enviar, o WhatsApp abre com a sua mensagem pronta para confirmar.</span>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap row">
+  <div>
+   <div class="logo"><span>Noti<b>cego</b></span></div>
+   <p style="margin-top:12px">Prévia de site desenvolvida por Ricardo Rückert (engenharia de prompt e IA especializada) para apresentação. Esta página não é o site oficial da Noticego; textos, serviços e dados de contato são ilustrativos e serão ajustados com a equipe.</p>
+  </div>
+  <nav aria-label="Rodapé"><a href="#topo">Início</a><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#diferenciais">Diferenciais</a><a href="#contato">Contato</a></nav>
+ </div>
+</footer>
+
+<a href="#" class="fab wa-link" data-msg="Olá! Vim pelo site da Noticego e gostaria de falar com a equipe." aria-label="Falar no WhatsApp">
+ <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.900-5.3 11.900-11.9 0-3.200-1.200-6.200-3.400-8.3zM12 21.7a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.700-.3-.4a9.9 9.9 0 0 1-1.500-5.2C2.1 6.4 6.5 2 12 2c2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.400-4.4 9.800-9.9 9.8zm5.400-7.4c-.3-.1-1.800-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.2c-.2.200-.4.200-.7.1a8 8 0 0 1-4-3.5c-.3-.5.300-.5.900-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.600-.1 1.800-.7 2-1.4.3-.7.300-1.3.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg>
+</a>
+
+<script>
+(function(){
+  // Número do WhatsApp da Noticego: desconhecido na prévia. Quando houver, preencher (ex.: "5547999999999").
+  // Vazio = wa.me abre o WhatsApp com a mensagem pronta para escolher o contato.
+  var WA_NUMBER = "";
+  function waUrl(msg){ return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg); }
+  document.querySelectorAll("a.wa-link").forEach(function(a){
+    a.href = waUrl(a.getAttribute("data-msg"));
+    a.target = "_blank"; a.rel = "noopener noreferrer";
+  });
+  var burger = document.getElementById("burger"), menu = document.getElementById("menu");
+  function setMenu(open){ menu.classList.toggle("open", open); burger.setAttribute("aria-expanded", open); }
+  burger.addEventListener("click", function(){ setMenu(!menu.classList.contains("open")); });
+  menu.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", function(){ setMenu(false); }); });
+  var form = document.getElementById("form");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var nome = document.getElementById("f-nome").value.trim();
+    var hint = document.getElementById("hint");
+    if(!nome){ hint.textContent = "Por favor, informe seu nome para continuarmos."; hint.style.color = "#b3261e"; document.getElementById("f-nome").focus(); return; }
+    var assunto = document.getElementById("f-assunto").value;
+    var msg = document.getElementById("f-msg").value.trim();
+    var texto = "Olá! Meu nome é " + nome + ". Vim pelo site da Noticego e tenho interesse em: " + assunto + "." + (msg ? "\n\n" + msg : "");
+    hint.style.color = ""; hint.textContent = "Abrindo o WhatsApp com a sua mensagem…";
+    window.open(waUrl(texto), "_blank", "noopener");
+  });
+})();
+</script>
+</body>
+</html>
