@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<title>Grupo Fancar · Concessionárias, seminovos, consórcio e seguros no Paraná e Mato Grosso (prévia)</title>
+<meta name="description" content="Prévia de site unificado do Grupo Fancar: concessionárias Ford, Volkswagen, Fiat, Renault, Honda e Mitsubishi, Fancar Seminovos, Consórcio Fancar e Fancor Seguros.">
+<meta name="theme-color" content="#0d1522">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2064%2064%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%232f6fed%22/%3E%3Cpath%20d%3D%22M18%2044V20h26M18%2032h20%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20fill%3D%22none%22/%3E%3Ccircle%20cx%3D%2246%22%20cy%3D%2244%22%20r%3D%224%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d1522;--ink2:#152032;--ink3:#22304a;--paper:#f4f5f8;--paper2:#e9ecf2;--line:#d5dbe5;--acc:#2f6fed;--acc2:#7aa7ff;--accd:#1f52c4;--txt:#1b1e22;--mut:#5c626b;--wa:#1faa59}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.65;color:var(--txt);background:var(--paper);overflow-x:hidden}
+h1,h2,h3,.disp{font-family:Manrope,Inter,system-ui,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.08}
+a{color:inherit;text-decoration:none}
+svg{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+section[id]{scroll-margin-top:84px}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);display:inline-flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:26px;height:2px;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:9px;font-weight:600;font-size:15.5px;border:1.5px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s,background .2s,border-color .2s,color .2s;text-align:center}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:#198f4a}
+.btn-acc{background:var(--acc);color:#fff}.btn-acc:hover{background:var(--accd);color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.3);color:#fff}.btn-ghost:hover{border-color:var(--acc2);background:rgba(255,255,255,.06)}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}.btn-line:hover{background:var(--ink);color:#fff}
+.preview{background:var(--acc);color:#fff;text-align:center;font-size:12.5px;font-weight:600;letter-spacing:.05em;padding:8px 14px}
+header.top{position:sticky;top:0;z-index:50;background:rgba(13,21,34,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;min-width:0}
+.logo svg{width:38px;height:38px;flex:none}
+.logo .t{display:flex;flex-direction:column;line-height:1;min-width:0}
+.logo .t b{font-family:Manrope,sans-serif;font-weight:800;font-size:20px;letter-spacing:.12em;white-space:nowrap}
+.logo .t small{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#9aa1aa;margin-top:5px;white-space:nowrap}
+nav.main{display:flex;align-items:center;gap:24px}
+nav.main a{color:#c9ced5;font-size:14.5px;font-weight:500;transition:color .2s}
+nav.main a:hover{color:#fff}
+nav.main a.btn{min-height:42px;padding:0 18px;color:#fff;font-size:14.5px}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.25);border-radius:10px;width:44px;height:44px;color:#fff;cursor:pointer;align-items:center;justify-content:center;flex:none}
+.burger svg{width:22px;height:22px}
+#menu{display:none;position:fixed;inset:0;z-index:80;background:var(--ink);color:#fff;padding:22px;flex-direction:column}
+#menu.open{display:flex}
+#menu .mh{display:flex;justify-content:space-between;align-items:center;height:52px;margin-bottom:24px}
+#menu .mh b{font-family:Manrope,sans-serif;letter-spacing:.14em}
+#close{background:none;border:1px solid rgba(255,255,255,.25);border-radius:10px;width:44px;height:44px;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+#menu nav{display:flex;flex-direction:column}
+#menu nav a{font-family:Manrope,sans-serif;font-size:26px;font-weight:600;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+#menu .btn{margin-top:28px}
+.hero{background:radial-gradient(900px 480px at 88% -5%,rgba(47,111,237,.32) 0,transparent 62%),linear-gradient(180deg,var(--ink) 0,#080d16 100%);color:#fff;padding:78px 0 0;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding-bottom:70px}
+.hero h1{font-size:clamp(36px,5.4vw,66px);margin:20px 0 22px;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--acc2)}
+.hero p.lead{font-size:19px;color:#b9bfc7;max-width:560px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero .note{margin-top:20px;font-size:13.5px;color:#8c939c}
+.art{position:relative;aspect-ratio:1/1;max-width:480px;margin-left:auto;width:100%}
+.art svg{width:100%;height:100%;display:block}
+.stats{border-top:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.025)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:26px 22px;border-left:1px solid rgba(255,255,255,.1)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font-family:Manrope,sans-serif;font-size:30px;font-weight:700;letter-spacing:-.02em}
+.stat span{font-size:13.5px;color:#9aa1aa;line-height:1.4;display:block;margin-top:2px}
+section.s{padding:96px 0}
+.head{max-width:720px;margin-bottom:52px}
+.head h2{font-size:clamp(30px,4vw,46px);margin:14px 0 16px}
+.head p{color:var(--mut);font-size:18px}
+.alt{background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dark{background:var(--ink);color:#fff}
+.dark .head p{color:#a6adb6}.dark h2{color:#fff}
+.cos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.co{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 28px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:box-shadow .25s,transform .25s}
+.co:hover{box-shadow:0 18px 44px rgba(0,0,0,.09);transform:translateY(-3px)}
+.co:before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--acc)}
+.co .ic{width:52px;height:52px;border-radius:12px;background:var(--ink);color:#fff;display:grid;place-items:center;margin-bottom:18px}
+.co .ic svg,.card .ic svg,.feat .ic svg,.fact .ic svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.co .tag{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);font-weight:700}
+.co h3{font-size:24px;margin:8px 0 10px}
+.co p{color:var(--mut);font-size:15.5px;line-height:1.6}
+.co ul{list-style:none;margin:16px 0 22px;display:grid;gap:8px;flex:1}
+.co li{font-size:15px;padding-left:20px;position:relative}
+.co li:before{content:"";position:absolute;left:0;top:.65em;width:9px;height:2px;background:var(--acc)}
+.co .acts{display:flex;flex-wrap:wrap;gap:10px}
+.co .btn{min-height:44px;padding:0 18px;font-size:14.5px}
+.path{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.step{padding:0 26px 0 0;position:relative}
+.step .dot{width:48px;height:48px;border-radius:50%;background:var(--ink3);border:1.5px solid rgba(255,255,255,.22);display:grid;place-items:center;font-family:Manrope,sans-serif;font-weight:700;font-size:17px;position:relative;z-index:1}
+.step:first-child .dot{background:var(--acc);border-color:var(--acc);color:#fff}
+.step:not(:last-child):after{content:"";position:absolute;top:23px;left:58px;right:10px;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.35),rgba(255,255,255,.08))}
+.step .who{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2);font-weight:600;margin:20px 0 6px}
+.step h3{font-size:22px;margin-bottom:10px;color:#fff}
+.step p{font-size:15.5px;color:#a6adb6;line-height:1.6}
+.fine{margin-top:30px;font-size:13.5px;color:#80878f}
+.dark .fine{color:#7d848d}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px 22px;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s}
+.card:hover{box-shadow:0 16px 40px rgba(0,0,0,.08);transform:translateY(-3px)}
+.card .ic{width:46px;height:46px;border-radius:11px;background:var(--paper2);color:var(--acc);display:grid;place-items:center;margin-bottom:16px;border:1px solid var(--line)}
+.card .by{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:600}
+.card h3{font-size:19px;margin:6px 0 8px}
+.card p{color:var(--mut);font-size:15px;line-height:1.55;flex:1}
+.card a.more{display:inline-flex;margin-top:16px;font-weight:600;font-size:14.5px;border-bottom:1.5px solid var(--acc);padding-bottom:2px;align-self:flex-start}
+.card a.more:hover{color:var(--acc)}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feat>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 26px}
+.feat .ic{width:40px;height:40px;color:var(--acc);margin-bottom:14px}
+.feat h3{font-size:20px;margin-bottom:8px}
+.feat p{font-size:15.5px;color:var(--mut);line-height:1.6}
+blockquote.q{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 26px;display:flex;flex-direction:column;gap:16px}
+blockquote.q p{font-size:16.5px;line-height:1.6}
+blockquote.q p:before{content:"“";font-family:Georgia,serif;font-size:42px;line-height:0;vertical-align:-.38em;color:var(--acc);margin-right:4px}
+blockquote.q footer b{display:block;font-family:Manrope,sans-serif}
+blockquote.q footer span{font-size:14px;color:var(--mut)}
+.units{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.unit{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:6px}
+.unit .b{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--acc)}
+.unit h3{font-size:19px}
+.unit p{font-size:14.5px;color:var(--mut);line-height:1.5}
+.unit .ln{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:8px;font-size:14px;font-weight:600}
+.unit .ln a{border-bottom:1.5px solid var(--line)}.unit .ln a:hover{border-color:var(--acc);color:var(--acc)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:-20px 0 30px}
+.filters button{font-family:inherit;font-size:14px;font-weight:600;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;cursor:pointer;color:var(--txt)}
+.filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.unit[hidden]{display:none}
+.box{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:start}
+.facts{display:grid;border:1px solid var(--line);background:#fff;border-radius:12px;overflow:hidden;margin-top:26px}
+.fact{padding:18px 22px;border-top:1px solid var(--line);display:flex;gap:14px;align-items:flex-start}
+.fact:first-child{border-top:0}
+.fact .ic{color:var(--acc);flex:none;margin-top:2px}
+.fact small{display:block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:600}
+.fact strong,.fact a{font-family:Manrope,sans-serif;font-size:17.5px;font-weight:600;letter-spacing:-.01em;line-height:1.35}
+.fact a{border-bottom:1.5px solid var(--line)}.fact a:hover{border-color:var(--acc)}
+form#form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px 30px;box-shadow:0 24px 60px rgba(0,0,0,.07)}
+form#form h3{font-size:24px;margin-bottom:6px}
+form#form .sub{color:var(--mut);font-size:15px;margin-bottom:22px}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.fld label{font-size:13.5px;font-weight:600}
+.fld input,.fld select,.fld textarea{font-family:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:9px;padding:12px 14px;background:var(--paper);color:var(--txt);width:100%}
+.fld textarea{min-height:110px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--acc);background:#fff}
+#f-err{color:#b3261e;font-size:14px;font-weight:600;min-height:20px;margin-bottom:6px}
+form#form .btn{width:100%}
+form#form .priv{font-size:12.5px;color:var(--mut);margin-top:12px}
+.mapcard{margin-top:22px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--ink);color:#fff}
+.mapcard svg{display:block;width:100%;height:auto}
+.mapcard .cap{padding:18px 22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.mapcard .cap b{font-family:Manrope,sans-serif}
+.mapcard .cap span{display:block;font-size:14px;color:#a6adb6}
+.mapcard .btn{min-height:42px;padding:0 18px;font-size:14px}
+footer.ft{background:#080d16;color:#a6adb6;padding:46px 0 110px;font-size:14px}
+footer.ft .fl{display:flex;flex-wrap:wrap;gap:12px 26px;margin-bottom:18px}
+footer.ft .fl a{color:#fff;font-weight:600;border-bottom:1px solid rgba(255,255,255,.25)}
+footer.ft p{max-width:900px;line-height:1.6}
+footer.ft .cred{margin-top:16px;color:#fff;font-weight:600}
+footer.ft .cred span{color:var(--acc2)}
+a.fab{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+a.fab svg{width:30px;height:30px}
+@media (max-width:1020px){
+ .cards{grid-template-columns:repeat(2,1fr)}
+ .units{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+ nav.main{display:none}.burger{display:inline-flex}
+ .hero{padding-top:46px}
+ .hero .grid{grid-template-columns:1fr;gap:34px;padding-bottom:46px}
+ .art{max-width:340px;margin:0 auto}
+ .stats .wrap{grid-template-columns:1fr 1fr}
+ .stat{padding:18px 14px}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(n+3){border-top:1px solid rgba(255,255,255,.1)}
+ .stat b{font-size:24px}
+ section.s{padding:68px 0}
+ .cos,.feat{grid-template-columns:1fr}
+ .path{grid-template-columns:1fr;gap:30px}
+ .step{padding:0 0 0 66px}.step .dot{position:absolute;left:0;top:0}.step .who{margin-top:2px}
+ .step:not(:last-child):after{top:56px;left:23px;right:auto;bottom:-26px;width:1px;height:auto;background:rgba(255,255,255,.18)}
+ .box{grid-template-columns:1fr;gap:36px}
+ .fr{grid-template-columns:1fr;gap:0}
+ form#form{padding:26px 20px}
+}
+@media (max-width:560px){
+ body{font-size:16px}
+ .cards,.units{grid-template-columns:1fr}
+ .hero .cta .btn{width:100%}
+ .logo .t small{display:none}
+ .logo .t b{font-size:17px}
+}
+.cos2{grid-template-columns:repeat(2,1fr)}@media (max-width:860px){.cos2{grid-template-columns:1fr}}</style>
+</head>
+<body id="topo">
+<div class="preview" role="note">PRÉVIA · proposta de site unificado para o Grupo Fancar · não é o site oficial</div>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#topo" aria-label="o Grupo Fancar, início"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2f6fed"/><path d="M18 44V20h26M18 32h20" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="46" cy="44" r="4" fill="#fff"/></svg><span class="t"><b>FANCAR</b><small>Grupo · PR e MT</small></span></a>
+  <nav class="main" aria-label="Principal"><a href="#empresas">Empresas</a><a href="#jornada">Jornada</a><a href="#unidades">Lojas</a><a href="#contato">Contato</a><a class="btn btn-wa wa-link" data-num="554230266042" data-msg="Olá, Grupo Fancar! Vim pelo site e gostaria de atendimento." href="https://wa.me/554230266042" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></nav>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<div id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+ <div class="mh"><b>FANCAR</b><button id="close" aria-label="Fechar menu">×</button></div>
+ <nav aria-label="Menu móvel"><a href="#empresas">Empresas</a><a href="#jornada">Jornada</a><a href="#unidades">Lojas</a><a href="#contato">Contato</a></nav>
+ <a class="btn btn-wa wa-link" data-num="554230266042" data-msg="Olá, Grupo Fancar! Vim pelo site e gostaria de atendimento." href="https://wa.me/554230266042" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Falar no WhatsApp</a>
+</div>
+<main>
+
+<section class="hero">
+ <div class="wrap grid">
+  <div>
+   <span class="eyebrow">Grupo Fancar · desde 1993</span>
+   <h1>Carro novo, seminovo, consórcio e seguro. <em>Uma Fancar só.</em></h1>
+   <p class="lead">Concessionárias de seis marcas no Paraná e no Mato Grosso, seminovos, administradora de consórcio e corretora de seguros reunidos numa única jornada: você escolhe o carro e o grupo resolve o resto.</p>
+   <div class="cta">
+    <a class="btn btn-wa wa-link" data-num="554230266042" data-msg="Olá, Grupo Fancar! Vim pelo site e quero ajuda para escolher meu próximo carro." href="https://wa.me/554230266042" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Falar com um consultor</a>
+    <a class="btn btn-ghost" href="#unidades">Encontrar uma loja</a>
+   </div>
+   <p class="note">Central de atendimento no WhatsApp (42) 3026-6042 · SAC do Consórcio 0800 015 4040</p>
+  </div>
+  <div class="art"><svg viewBox="0 0 480 480" role="img" aria-label="Ilustração: as quatro frentes do Grupo Fancar ligadas em uma jornada">
+ <defs><linearGradient id="gf1" x1="0" x2="1"><stop offset="0" stop-color="#2f6fed"/><stop offset="1" stop-color="#7aa7ff"/></linearGradient>
+ <radialGradient id="gf2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2f6fed" stop-opacity=".45"/><stop offset="1" stop-color="#2f6fed" stop-opacity="0"/></radialGradient></defs>
+ <circle cx="240" cy="240" r="205" fill="none" stroke="rgba(255,255,255,.08)"/>
+ <circle cx="240" cy="240" r="150" fill="url(#gf2)"/>
+ <path d="M60 370C140 300 200 330 240 260S340 150 420 110" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="40" stroke-linecap="round"/>
+ <path d="M60 370C140 300 200 330 240 260S340 150 420 110" fill="none" stroke="url(#gf1)" stroke-width="3" stroke-dasharray="14 12" stroke-linecap="round"/>
+ <g transform="translate(168 196)"><path d="M10 52V36l16-24h88l20 24v16z" fill="#152032" stroke="#7aa7ff" stroke-width="2.5" stroke-linejoin="round"/><path d="M34 16l-12 20h96l-12-20z" fill="#22304a"/><circle cx="36" cy="54" r="12" fill="#0d1522" stroke="#fff" stroke-width="3"/><circle cx="108" cy="54" r="12" fill="#0d1522" stroke="#fff" stroke-width="3"/><path d="M0 40h10M134 40h10" stroke="#7aa7ff" stroke-width="3" stroke-linecap="round"/></g>
+ <g font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">
+  <g transform="translate(70 360)"><circle r="30" fill="#152032" stroke="#2f6fed" stroke-width="2"/><text y="5" font-size="12">0 km</text><text y="52">Novos</text></g>
+  <g transform="translate(160 120)"><circle r="30" fill="#152032" stroke="#2f6fed" stroke-width="2"/><path d="M-12 2l-4-4M-14 6a14 14 0 1 0 2-12" stroke="#7aa7ff" stroke-width="2.4" fill="none" stroke-linecap="round"/><text y="52">Seminovos</text></g>
+  <g transform="translate(330 380)"><circle r="30" fill="#152032" stroke="#2f6fed" stroke-width="2"/><circle r="11" fill="none" stroke="#7aa7ff" stroke-width="2.4"/><path d="M0-6v12M-3-3h5a2 2 0 0 1 0 4h-4a2 2 0 0 0 0 4h5" stroke="#7aa7ff" stroke-width="1.6" fill="none"/><text y="52">Consórcio</text></g>
+  <g transform="translate(410 110)"><circle r="30" fill="#152032" stroke="#2f6fed" stroke-width="2"/><path d="M0-13l11 4v8c0 7-5 11-11 13-6-2-11-6-11-13v-8z" stroke="#7aa7ff" stroke-width="2.4" fill="none"/><text y="52">Seguro</text></g>
+ </g>
+</svg></div>
+ </div>
+ <div class="stats"><div class="wrap">
+  <div class="stat"><b>19 lojas</b><span>listadas no site de seminovos do grupo</span></div>
+  <div class="stat"><b>6 marcas</b><span>Ford, Volkswagen, Fiat, Renault, Honda e Mitsubishi</span></div>
+  <div class="stat"><b>PR e MT</b><span>dois estados, uma só jornada</span></div>
+  <div class="stat"><b>~500</b><span>colaboradores no grupo</span></div>
+ </div></div>
+</section>
+
+<section class="s" id="empresas">
+ <div class="wrap">
+  <div class="head"><span class="eyebrow">As empresas do grupo</span><h2>Quatro negócios que hoje vivem em sites separados.</h2><p>Nesta proposta, concessionárias, seminovos, consórcio e seguros ficam lado a lado, e o cliente passa de um para o outro sem recomeçar a conversa.</p></div>
+  <div class="cos cos2">
+   <article class="co"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4l2-5h14l2 5v4z"/><circle cx="7.5" cy="16.5" r="1.8"/><circle cx="16.5" cy="16.5" r="1.8"/><path d="M5 12h14"/></svg></div><span class="tag">Concessionárias</span><h3>Fancar 0 km</h3><p>Concessionárias Ford, Volkswagen, Fiat, Renault, Honda e Mitsubishi em cidades do Paraná e do Mato Grosso.</p><ul><li>Seis marcas no mesmo grupo</li><li>Lojas em 13 cidades</li><li>Atendimento local em cada unidade</li></ul><div class="acts"><a class="btn btn-wa wa-link" data-num="554230266042" data-msg="Olá! Quero conhecer os carros 0 km do Grupo Fancar." href="https://wa.me/554230266042" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Quero um 0 km</a><a class="btn btn-line" href="#unidades">Ver lojas</a></div></article>
+   <article class="co"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="14" r="4"/><path d="M11 11l9-9M16 6l3 3"/></svg></div><span class="tag">Seminovos</span><h3>Fancar Seminovos</h3><p>Estoque de seminovos do grupo e avaliação do seu usado na troca.</p><ul><li>Estoque online</li><li>Avaliação do usado</li><li>Atendimento pela central do grupo</li></ul><div class="acts"><a class="btn btn-wa wa-link" data-num="554230266042" data-msg="Olá! Quero ver seminovos e avaliar meu usado." href="https://wa.me/554230266042" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Avaliar meu usado</a><a class="btn btn-line" href="https://seminovos.fancar.com.br/" target="_blank" rel="noopener">Ver estoque</a></div></article>
+   <article class="co"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6.5v11"/></svg></div><span class="tag">Consórcio</span><h3>Consórcio Fancar</h3><p>Administradora de consórcio do grupo, autorizada pelo Banco Central.</p><ul><li>Sem juros e sem entrada, como o Consórcio Fancar anuncia</li><li>Simulador online</li><li>Área do cliente e 2ª via do boleto</li></ul><div class="acts"><a class="btn btn-wa wa-link" data-num="554291426922" data-msg="Olá, Consórcio Fancar! Vim pelo site do grupo e quero simular um consórcio." href="https://wa.me/554291426922" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Simular consórcio</a><a class="btn btn-line" href="https://www.consorciofancar.com.br/" target="_blank" rel="noopener">Site do consórcio</a></div></article>
+   <article class="co"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><span class="tag">Seguros</span><h3>Fancor Seguros</h3><p>A corretora de seguros do Grupo Fancar, para proteger o carro que você acabou de levar.</p><ul><li>Seguro para quem compra no grupo</li><li>Cotação junto com a compra</li><li>Atendimento pela central</li></ul><div class="acts"><a class="btn btn-wa wa-link" data-num="554230266042" data-msg="Olá! Quero cotar um seguro com a Fancor Seguros." href="https://wa.me/554230266042" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Cotar seguro</a></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="s dark" id="jornada">
+ <div class="wrap">
+  <div class="head"><span class="eyebrow">A jornada unificada</span><h2>Do test-drive à apólice, com o mesmo atendimento.</h2><p>Hoje cada empresa do grupo tem o próprio site e o próprio canal. Juntas, elas viram uma venda maior e um cliente que volta.</p></div>
+  <div class="path">
+   <div class="step"><div class="dot">1</div><div class="who">Concessionárias e seminovos</div><h3>Escolha o carro</h3><p>0 km de seis marcas ou seminovo do estoque do grupo, na loja mais perto de você.</p></div>
+   <div class="step"><div class="dot">2</div><div class="who">Consórcio Fancar</div><h3>Planeje a compra</h3><p>Consórcio da administradora do próprio grupo, com simulação online.</p></div>
+   <div class="step"><div class="dot">3</div><div class="who">Fancor Seguros</div><h3>Saia protegido</h3><p>Cotação de seguro já no momento da compra, com a corretora do grupo.</p></div>
+   <div class="step"><div class="dot">4</div><div class="who">Fancar Seminovos</div><h3>Troque quando quiser</h3><p>Avaliação do usado para dar entrada no próximo carro, dentro de casa.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="s alt" id="unidades">
+ <div class="wrap">
+  <div class="head"><span class="eyebrow">Onde estamos</span><h2>Encontre a loja Fancar mais perto</h2><p>Endereços, telefones e WhatsApp conforme o site Fancar Seminovos. Filtre por marca ou estado.</p></div>
+  <div class="filters" role="group" aria-label="Filtrar lojas"><button type="button" data-f="all" aria-pressed="true">Todas</button><button type="button" data-f="Ford" aria-pressed="false">Ford</button><button type="button" data-f="Volkswagen" aria-pressed="false">Volkswagen</button><button type="button" data-f="Fiat" aria-pressed="false">Fiat</button><button type="button" data-f="Renault" aria-pressed="false">Renault</button><button type="button" data-f="Honda" aria-pressed="false">Honda</button><button type="button" data-f="Mitsubishi" aria-pressed="false">Mitsubishi</button><button type="button" data-f="PR" aria-pressed="false">Paraná</button><button type="button" data-f="MT" aria-pressed="false">Mato Grosso</button></div>
+  <div class="units" id="lista"><article class="unit" data-marca="Fiat" data-uf="PR"><span class="b">Fiat · PR</span><h3>Fiat Fancar - Cianorte</h3><p>Av. Pará, 564 - Centro, Cianorte, PR</p>
+<div class="ln"><a href="tel:+554436312600">(44) 3631-2600</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Fiat Fancar - Cianorte." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/YyjzoSojb1dRaPKs7" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Mitsubishi" data-uf="PR"><span class="b">Mitsubishi · PR</span><h3>Fancar Mitsubishi - Umuarama</h3><p>Av. Paraná, 8130 - Zona III, Umuarama - PR</p>
+<div class="ln"><a href="tel:+554436211919">(44) 3621-1919</a><a class=" wa-link" data-num="558005914688" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Fancar Mitsubishi - Umuarama." href="https://wa.me/558005914688" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/Cd2znGzfwEjuQ4Zi7" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Mitsubishi" data-uf="PR"><span class="b">Mitsubishi · PR</span><h3>Fancar Mitsubishi - Foz do Iguaçu</h3><p>Av. Juscelino Kubitscheck, 2014 - América, Foz do Iguaçu - PR, 85864-055</p>
+<div class="ln"><a href="tel:+554531321515">(45) 3132-1515</a><a class=" wa-link" data-num="558005914688" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Fancar Mitsubishi - Foz do Iguaçu." href="https://wa.me/558005914688" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/yPenWwSvtSNp8ju69" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Fiat" data-uf="PR"><span class="b">Fiat · PR</span><h3>Fiat Fancar - Goioerê</h3><p>Av. Santos Dumont, 999  - Centro, Goioerê, PR</p>
+<div class="ln"><a href="tel:+554435217272">(44) 3521-7272</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Fiat Fancar - Goioerê." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/1imR9pMQYGNohddL6" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Ford" data-uf="PR"><span class="b">Ford · PR</span><h3>Ford Fancar - Cascavel</h3><p>Av. Brasil, 1738 São Cristóvão, Cascavel, PR</p>
+<div class="ln"><a href="tel:+554532208200">(45) 3220-8200</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Ford Fancar - Cascavel." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/HufPj4z22aBvw6nv5" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Ford" data-uf="PR"><span class="b">Ford · PR</span><h3>Ford Fancar - Foz do Iguaçu</h3><p>Av. Juscelino Kubistcheck 2014 Jardim América, Foz do Iguaçu, PR</p>
+<div class="ln"><a href="tel:+554531986600">(45) 3198-6600</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Ford Fancar - Foz do Iguaçu." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/6Z8h34M7NxMVNazf8" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Ford" data-uf="PR"><span class="b">Ford · PR</span><h3>Ford Fancar - Guarapuava</h3><p>Rua Jorge Alves Ribeiro, 600 Conradinho, Guarapuava, PR</p>
+<div class="ln"><a href="tel:+554231416000">(42) 3141-6000</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Ford Fancar - Guarapuava." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/emBe4Zz19FXNRQrT8" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Ford" data-uf="PR"><span class="b">Ford · PR</span><h3>Ford Fancar - Pato Branco</h3><p>Via Lateral Dorico Tartari, 6380 Fraron, Pato Branco, PR</p>
+<div class="ln"><a href="tel:+554632203400">(46) 3220-3400</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Ford Fancar - Pato Branco." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/uemYEq4CUjoUvkqt6" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Ford" data-uf="PR"><span class="b">Ford · PR</span><h3>Ford Fancar - Ponta Grossa</h3><p>Av. Monteiro Lobato, 600 Jardim Carvalho, Ponta Grossa, PR</p>
+<div class="ln"><a href="tel:+554230266000">(42) 3026-6000</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Ford Fancar - Ponta Grossa." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/CbP6PJax4oLVPFd59" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Ford" data-uf="MT"><span class="b">Ford · MT</span><h3>Ford Fancar - Primavera do Leste</h3><p>Av. São Paulo, 790 - Distrito Industrial, Primavera do Leste - MT, 78850-000</p>
+<div class="ln"><a href="tel:+556634983902">(66) 3498-3902</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Ford Fancar - Primavera do Leste." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/TeDga7cNRUtp8AL67" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Ford" data-uf="MT"><span class="b">Ford · MT</span><h3>Ford Fancar - Rondonópolis</h3><p>Rua Fernando Corrêa da Costa, 3244 Jardim Guanabara, Rondonópolis, MT</p>
+<div class="ln"><a href="tel:+556634396000">(66) 3439-6000</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Ford Fancar - Rondonópolis." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/48hF8UHL7qfWaeUi7" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Ford" data-uf="PR"><span class="b">Ford · PR</span><h3>Ford Fancar - Toledo</h3><p>Av. Parigot de Souza, 1615 - Jardim Porto Alegre, Toledo - PR, 85905-380</p>
+<div class="ln"><a href="tel:+554531251000">(45) 3125-1000</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Ford Fancar - Toledo." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/GZC7g3wYpqtpkrcf6" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Ford" data-uf="PR"><span class="b">Ford · PR</span><h3>Ford Fancar - Umuarama</h3><p>Av. Paraná, 8110 Zona III, Umuarama, PR</p>
+<div class="ln"><a href="tel:+554436211900">(44) 3621-1900</a><a class=" wa-link" data-num="554436211900" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Ford Fancar - Umuarama." href="https://wa.me/554436211900" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/a2JvYTUajRi9gpY96" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Honda" data-uf="PR"><span class="b">Honda · PR</span><h3>Honda Fancar - Ponta Grossa</h3><p>Av. Ernesto Viléla, 1801 - Nova Rússia, Ponta Grossa - PR, 84070-000</p>
+<div class="ln"><a href="tel:+554232396400">(42) 3239-6400</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Honda Fancar - Ponta Grossa." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/QJ9FhE6rGjsQ7hDk6" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Renault" data-uf="PR"><span class="b">Renault · PR</span><h3>Renault Fancar - Campo Mourão</h3><p>Av. Cap. Índio Bandeira, 2499 - Centro, Campo Mourão - PR, 87300-005</p>
+<div class="ln"><a href="tel:+554435995020">(44) 3599-5020</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Renault Fancar - Campo Mourão." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/2Mg5iKpFJAm8tKun7" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Renault" data-uf="MT"><span class="b">Renault · MT</span><h3>Renault Fancar - Rondonópolis</h3><p>R. Fernando Corrêa da Costa, 3328 - Jardim Guanabara II, Rondonópolis - MT, 78710-186</p>
+<div class="ln"><a href="tel:+556634110600">(66) 3411-0600</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Renault Fancar - Rondonópolis." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/ppMf9gkSy7gZyKBk9" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Volkswagen" data-uf="PR"><span class="b">Volkswagen · PR</span><h3>Volkswagen Fancar - Campo Mourão</h3><p>Av. Cap. Índio Bandeira, 2479 - Centro, Campo Mourão - PR</p>
+<div class="ln"><a href="tel:+554435995000">(44) 3599-5000</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Volkswagen Fancar - Campo Mourão." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/xBJXBbdQjAFNiH2V7" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Volkswagen" data-uf="PR"><span class="b">Volkswagen · PR</span><h3>Volkswagen Fancar - Palotina</h3><p>Av. Pres. Kenedy, 3242 - Morada do Sol, Palotina, PR</p>
+<div class="ln"><a href="tel:+554436496004">(44) 3649-6004</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Volkswagen Fancar - Palotina." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/nHJbKRxWe8BGQ7zdA" target="_blank" rel="noopener">Mapa</a></div></article><article class="unit" data-marca="Volkswagen" data-uf="PR"><span class="b">Volkswagen · PR</span><h3>Volkswagen Fancar - Toledo</h3><p>Av. Parigot de Souza, 1615 - Centro, Toledo, PR</p>
+<div class="ln"><a href="tel:+554521039090">(45) 2103-9090</a><a class=" wa-link" data-num="554230266042" data-msg="Olá! Vim pelo site do Grupo Fancar e quero falar com a Volkswagen Fancar - Toledo." href="https://wa.me/554230266042" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/4zmqrPKw6MeuAJnz7" target="_blank" rel="noopener">Mapa</a></div></article></div>
+  <p class="fine" id="contador" aria-live="polite"></p>
+ </div>
+</section>
+
+<section class="s" id="contato">
+ <div class="wrap box">
+  <div>
+   <span class="eyebrow">Fale com o grupo</span>
+   <h2 style="font-size:clamp(30px,4vw,44px);margin:14px 0 16px">Um pedido, o grupo inteiro.</h2>
+   <p style="color:var(--mut);font-size:18px">Conte o que procura e a mensagem chega pronta no WhatsApp certo: consórcio vai para o Consórcio Fancar, e carro ou seguro vai para a central do grupo.</p>
+   <div class="facts">
+    <div class="fact"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><div><small>Central no WhatsApp</small><a class=" wa-link" data-num="554230266042" data-msg="Olá, Grupo Fancar! Vim pelo site." href="https://wa.me/554230266042" target="_blank" rel="noopener">(42) 3026-6042</a></div></div>
+    <div class="fact"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6.5v11"/></svg></span><div><small>Consórcio Fancar · SAC</small><a href="tel:08000154040">0800 015 4040</a></div></div>
+    <div class="fact"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><div><small>Consórcio Fancar · Ouvidoria</small><a href="tel:08006061900">0800 606 1900</a></div></div>
+    <div class="fact"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><small>Ouvidoria por e-mail</small><a href="mailto:ouvidoria@consorciofancar.com.br">ouvidoria@consorciofancar.com.br</a></div></div>
+   </div>
+  </div>
+  <form id="form" novalidate>
+   <h3>Quero ser atendido</h3>
+   <p class="sub">Você revisa a mensagem antes de enviar.</p>
+   <div class="fr">
+    <div class="fld"><label for="f-nome">Seu nome *</label><input id="f-nome" autocomplete="name" placeholder="Nome e sobrenome"></div>
+    <div class="fld"><label for="f-cidade">Cidade</label><select id="f-cidade"><option>Campo Mourão</option><option>Cascavel</option><option>Cianorte</option><option>Foz do Iguaçu</option><option>Goioerê</option><option>Guarapuava</option><option>Palotina</option><option>Pato Branco</option><option>Ponta Grossa</option><option>Primavera do Leste</option><option>Rondonópolis</option><option>Toledo</option><option>Umuarama</option><option>Outra cidade</option></select></div>
+   </div>
+   <div class="fr">
+    <div class="fld"><label for="f-int">Interesse</label><select id="f-int"><option>Carro 0 km</option><option>Seminovo</option><option>Consórcio</option><option>Seguro</option><option>Avaliar meu usado</option></select></div>
+    <div class="fld"><label for="f-marca">Marca</label><select id="f-marca"><option>Indiferente</option><option>Ford</option><option>Volkswagen</option><option>Fiat</option><option>Renault</option><option>Honda</option><option>Mitsubishi</option></select></div>
+   </div>
+   <div class="fld"><label for="f-msg">O que você procura *</label><textarea id="f-msg" placeholder="Ex.: SUV automático até R$ 150 mil, tenho um usado para dar de entrada"></textarea></div>
+   <p id="f-err" role="alert" aria-live="polite"></p>
+   <button class="btn btn-wa" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Enviar pelo WhatsApp</button>
+   <p class="priv">Nada é enviado automaticamente: o WhatsApp abre com a mensagem pronta para você confirmar.</p>
+  </form>
+ </div>
+</section>
+
+</main>
+<footer class="ft">
+ <div class="wrap">
+  <div class="fl"><a href="#topo">Voltar ao topo</a><a href="https://seminovos.fancar.com.br/" target="_blank" rel="noopener">Fancar Seminovos</a><a href="https://www.consorciofancar.com.br/" target="_blank" rel="noopener">Consórcio Fancar</a></div>
+  <p>Prévia de demonstração para apresentação ao Grupo Fancar (concessionárias, Fancar Seminovos, Consórcio Fancar e Fancor Seguros). Não é o site oficial, não está indexada em buscadores e não representa a empresa. Lojas, endereços, telefones e WhatsApp conforme o site Fancar Seminovos; contatos do consórcio conforme consorciofancar.com.br; dados do grupo conforme o próprio site do consórcio. Conferido em 03/12/2026. Ilustrações vetoriais criadas para esta prévia.</p>
+  <p class="cred">Prévia elaborada por Ricardo Rückert · <span>engenharia de prompt e IA especializada</span></p>
+ </div>
+</footer>
+<a class="fab wa-link" data-num="554230266042" data-msg="Olá, Grupo Fancar! Vim pelo site e gostaria de atendimento." href="https://wa.me/554230266042" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="i-wa" d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.7a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.3-.4a9.9 9.9 0 0 1-1.5-5.2C2.1 6.4 6.5 2 12 2c2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.4-4.4 9.8-9.9 9.8zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.2c-.2.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></defs></svg>
+<script>
+(function(){
+ function wa(num,msg){return "https://wa.me/"+num+"?text="+encodeURIComponent(msg)}
+ document.querySelectorAll("a.wa-link").forEach(function(a){a.href=wa(a.getAttribute("data-num"),a.getAttribute("data-msg")||"Olá!")});
+ var menu=document.getElementById("menu"),burger=document.getElementById("burger"),closeB=document.getElementById("close");
+ function setMenu(o){menu.classList.toggle("open",o);burger.setAttribute("aria-expanded",o?"true":"false");document.body.style.overflow=o?"hidden":""}
+ burger.addEventListener("click",function(){setMenu(true)});
+ closeB.addEventListener("click",function(){setMenu(false)});
+ menu.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){setMenu(false)})});
+ document.addEventListener("keydown",function(e){if(e.key==="Escape")setMenu(false)});
+ window.addEventListener("resize",function(){if(window.innerWidth>860)setMenu(false)});
+ window.__wa=wa;
+ 
+ document.getElementById("form").addEventListener("submit",function(e){
+  e.preventDefault();
+  var g=function(id){var el=document.getElementById(id);return el?el.value.trim():""};
+  var err=document.getElementById("f-err");
+  if(!g("f-nome")||!g("f-msg")){err.textContent="Preencha seu nome e o que você precisa.";return}
+  err.textContent="";
+  var t=(function(){return "Olá, Grupo Fancar! Meu nome é "+g("f-nome")+".\nCidade: "+g("f-cidade")+"\nInteresse: "+g("f-int")+"\nMarca: "+g("f-marca")+"\n\n"+g("f-msg")+"\n\n(Mensagem enviada pelo site do Grupo Fancar)";})();
+  var num=(function(){var i=g("f-int"),m=g("f-marca");if(i==="Consórcio")return "554291426922";if(m==="Mitsubishi"&&(i==="Carro 0 km"))return "558005914688";return "554230266042";})();
+  var u=wa(num,t);
+  var w=window.open(u,"_blank");
+  if(w){try{w.opener=null}catch(x){}}else{window.location.href=u}
+ });
+
+ var bs=document.querySelectorAll(".filters button"),us=document.querySelectorAll("#lista .unit"),ct=document.getElementById("contador");
+ function apply(f){var n=0;us.forEach(function(u){var s=f==="all"||u.dataset.marca===f||u.dataset.uf===f;u.hidden=!s;if(s)n++});bs.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.f===f?"true":"false")});ct.textContent=n+(n===1?" loja exibida":" lojas exibidas")}
+ bs.forEach(function(b){b.addEventListener("click",function(){apply(b.dataset.f)})});apply("all");
+
+})();
+</script>
+</body>
+</html>
