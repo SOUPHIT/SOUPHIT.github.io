@@ -1,8 +1,6 @@
 /* Catálogo da vitrine SouPhit.
-   Para ativar os links de afiliado (quando o cadastro na Amazon Associates
-   ou na Shopee estiver pronto), preencha apenas o campo affiliate_url
-   de cada item. O botão "Ver na Amazon" usa affiliate_url se existir;
-   senão, usa product_url. Não invente dados: troque só o link. */
+   O botão "Ver na Amazon" usa affiliate_url se existir; senão, usa product_url.
+   Tag de Associado: souphit-20. */
 window.SOUPHIT_PRODUCTS = [
   {
     "id": "mondial-l99",
@@ -16,7 +14,7 @@ window.SOUPHIT_PRODUCTS = [
     "image_url": "https://m.media-amazon.com/images/I/71KFAoTV+hL._AC_SL1500_.jpg",
     "category": "equipamentos",
     "group": "preparo",
-    "affiliate_url": null
+    "affiliate_url": "https://www.amazon.com.br/dp/B07QK91PTZ?tag=souphit-20"
   },
   {
     "id": "mondial-e10",
@@ -30,7 +28,7 @@ window.SOUPHIT_PRODUCTS = [
     "image_url": "https://m.media-amazon.com/images/I/815obUJiSQL._AC_SL1500_.jpg",
     "category": "equipamentos",
     "group": "preparo",
-    "affiliate_url": null
+    "affiliate_url": "https://www.amazon.com.br/dp/B0764H7W59?tag=souphit-20"
   },
   {
     "id": "stanley-quick-flip",
@@ -44,7 +42,7 @@ window.SOUPHIT_PRODUCTS = [
     "image_url": "https://m.media-amazon.com/images/I/51pimE-7XRL._AC_SL1500_.jpg",
     "category": "equipamentos",
     "group": "preparo",
-    "affiliate_url": null
+    "affiliate_url": "https://www.amazon.com.br/dp/B0HF1LQFDD?tag=souphit-20"
   },
   {
     "id": "grings-matcha",
@@ -58,7 +56,7 @@ window.SOUPHIT_PRODUCTS = [
     "image_url": "https://m.media-amazon.com/images/I/61be7lE4n7L._AC_SL1000_.jpg",
     "category": "chas",
     "group": "chas",
-    "affiliate_url": null
+    "affiliate_url": "https://www.amazon.com.br/dp/B07X61PPYQ?tag=souphit-20"
   },
   {
     "id": "copra-500",
@@ -72,7 +70,7 @@ window.SOUPHIT_PRODUCTS = [
     "image_url": "https://m.media-amazon.com/images/I/71VaBwxCBaL._AC_SL1500_.jpg",
     "category": "oleos",
     "group": "despensa",
-    "affiliate_url": null
+    "affiliate_url": "https://www.amazon.com.br/dp/B07L5VCSL7?tag=souphit-20"
   },
   {
     "id": "twinings-hortela",
@@ -86,7 +84,7 @@ window.SOUPHIT_PRODUCTS = [
     "image_url": "https://m.media-amazon.com/images/I/817NllOmCdL._AC_SL1500_.jpg",
     "category": "chas",
     "group": "chas",
-    "affiliate_url": null
+    "affiliate_url": "https://www.amazon.com.br/dp/B07XSJ8DK8?tag=souphit-20"
   },
   {
     "id": "copra-200",
@@ -100,7 +98,7 @@ window.SOUPHIT_PRODUCTS = [
     "image_url": "https://m.media-amazon.com/images/I/71foXFYRu6L._AC_SL1500_.jpg",
     "category": "oleos",
     "group": "despensa",
-    "affiliate_url": null
+    "affiliate_url": "https://www.amazon.com.br/dp/B07M93MRL5?tag=souphit-20"
   },
   {
     "id": "qualicoco-200",
@@ -114,7 +112,7 @@ window.SOUPHIT_PRODUCTS = [
     "image_url": "https://m.media-amazon.com/images/I/61EqyO+Rb9L._AC_SL1200_.jpg",
     "category": "oleos",
     "group": "despensa",
-    "affiliate_url": null
+    "affiliate_url": "https://www.amazon.com.br/dp/B08BPLBPQP?tag=souphit-20"
   },
   {
     "id": "leao-gengibre",
@@ -128,7 +126,7 @@ window.SOUPHIT_PRODUCTS = [
     "image_url": "https://m.media-amazon.com/images/I/81QX15+--5L._AC_SL1500_.jpg",
     "category": "chas",
     "group": "chas",
-    "affiliate_url": null
+    "affiliate_url": "https://www.amazon.com.br/dp/B07YDWK9MY?tag=souphit-20"
   }
 ];
 
