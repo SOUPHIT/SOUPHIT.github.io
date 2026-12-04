@@ -130,4 +130,16 @@
       });
     });
   }
+
+  /* Apply affiliate_url from the product map when it is filled in. */
+  if (window.SOUPHIT_PRODUCTS && typeof window.souphitBuyUrl === "function") {
+    var byId = {};
+    window.SOUPHIT_PRODUCTS.forEach(function (p) { byId[p.id] = p; });
+    document.querySelectorAll("a.js-buy[data-product-id]").forEach(function (a) {
+      var p = byId[a.getAttribute("data-product-id")];
+      if (!p) return;
+      a.setAttribute("href", window.souphitBuyUrl(p));
+    });
+  }
+
 })();
