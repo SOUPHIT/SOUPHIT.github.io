@@ -139,6 +139,9 @@
       var p = byId[a.getAttribute("data-product-id")];
       if (!p) return;
       a.setAttribute("href", window.souphitBuyUrl(p));
+      if (p.affiliate_url) {
+        a.setAttribute("rel", "sponsored nofollow noopener");
+      }
     });
   }
 
