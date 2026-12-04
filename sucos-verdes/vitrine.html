@@ -14,6 +14,18 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-11144361473"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-11144361473');
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="pay.kiwify.com.br"]');
+      if (a) gtag('event', 'conversion', {'send_to': 'AW-11144361473/o2I7CID78cQdEIHshcIp', 'transport_type': 'beacon'});
+    }, true);
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -236,8 +248,10 @@
           <h3>Políticas</h3>
           <ul>
             <li><a href="index.html#aviso">Aviso de saúde</a></li>
-            <li><a href="index.html#privacidade">Privacidade</a></li>
-            <li><a href="index.html#reembolso">Reembolso</a></li>
+            <li><a href="privacidade.html">Política de privacidade</a></li>
+            <li><a href="termos.html">Termos de uso</a></li>
+            <li><a href="reembolso.html">Política de reembolso</a></li>
+            <li><a href="mailto:ricardoruckert80@gmail.com">Contato: ricardoruckert80@gmail.com</a></li>
           </ul>
         </div>
       </div>
