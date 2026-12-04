@@ -323,8 +323,13 @@ p:last-child { margin-bottom: 0; }
   from { opacity: 0; transform: translateY(22px); }
   to { opacity: 1; transform: translateY(0); }
 }
-.hero-copy { animation: fadeRise 1s var(--ease) both; }
-.hero-visual { animation: fadeRise 1.15s var(--ease) 0.12s both; }
+/* Hero sem fade de opacidade: o LCP não espera a animação (só desliza) */
+@keyframes heroRise {
+  from { transform: translateY(22px); }
+  to { transform: translateY(0); }
+}
+.hero-copy { animation: heroRise 1s var(--ease) both; }
+.hero-visual { animation: heroRise 1.15s var(--ease) 0.12s both; }
 
 /* Reveal */
 .reveal {
