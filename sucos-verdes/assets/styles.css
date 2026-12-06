@@ -861,3 +861,13 @@ a.product-card { color: inherit; text-decoration: none; }
 }
 
 .product-body h3 { text-wrap: pretty; overflow-wrap: break-word; }
+
+/* --- conversão: lista da amostra e barra de compra fixa no celular --- */
+.sample-list{margin:.4rem 0 1rem 1.1rem;padding:0;list-style:disc}
+.sample-list li{margin:.2rem 0}
+.sticky-buy{display:none}
+@media (max-width:760px){
+  .sticky-buy{display:block;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:.6rem .9rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(247,243,235,.96);border-top:1px solid rgba(31,61,43,.15);box-shadow:0 -6px 18px rgba(0,0,0,.08)}
+  .sticky-buy .btn{width:100%;justify-content:center}
+  body{padding-bottom:4.6rem}
+}
