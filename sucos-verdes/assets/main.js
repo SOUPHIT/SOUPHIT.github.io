@@ -46,6 +46,19 @@
     reveals.forEach(function (el) { el.classList.add("is-visible"); });
   }
 
+  /* Barra de compra no celular: só aparece depois que a seção de preço passou */
+  var sticky = document.getElementById("sticky-buy");
+  var preco = document.getElementById("preco");
+  if (sticky && preco) {
+    var checkSticky = function () {
+      var r = preco.getBoundingClientRect();
+      sticky.classList.toggle("is-on", r.bottom < window.innerHeight * 0.5);
+    };
+    checkSticky();
+    window.addEventListener("scroll", checkSticky, { passive: true });
+    window.addEventListener("resize", checkSticky);
+  }
+
   /* FAQ accordion */
   document.querySelectorAll(".faq-item button").forEach(function (btn) {
     btn.addEventListener("click", function () {
