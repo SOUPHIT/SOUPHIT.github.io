@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Fill Barbearia">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#a97c37"/><stop offset=".5" stop-color="#e8cf95"/><stop offset="1" stop-color="#a97c37"/></linearGradient></defs>
+<circle cx="120" cy="120" r="116" fill="#0e0d0b" stroke="url(#g)" stroke-width="5"/>
+<circle cx="120" cy="120" r="100" fill="#f4ecdc"/>
+<circle cx="120" cy="120" r="94" fill="none" stroke="#0e0d0b" stroke-width="1.5"/>
+<path fill="#0e0d0b" d="M80 106 L68 72 L88 84 L86 52 L104 76 L112 40 L124 72 L140 44 L144 76 L164 56 L160 88 L178 80 L164 108 C168 116 168 128 164 134 C164 160 150 180 120 188 C90 180 76 160 76 134 C72 128 72 116 80 106 Z"/>
+<path d="M104 140 C110 136 116 137 120 140 C124 137 130 136 136 140" fill="none" stroke="#f4ecdc" stroke-width="3" stroke-linecap="round"/>
+<path d="M110 150 C116 153 124 153 130 150" fill="none" stroke="#f4ecdc" stroke-width="3" stroke-linecap="round"/>
+<path d="M22 168 L38 158 L202 158 L218 168 L202 178 L208 196 L32 196 L38 178 Z" fill="url(#g)"/>
+<path d="M38 158 L38 178 M202 158 L202 178" stroke="#7a5a26" stroke-width="2"/>
+<text x="120" y="184" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="22" fill="#0e0d0b" letter-spacing="1">Fill Barbearia</text>
+</svg>
